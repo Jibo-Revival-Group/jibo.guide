@@ -1,0 +1,117 @@
+---
+title: Revive Jibo with BEep (Easiest)
+description: How to revive a Jibo robot with 5x1 and the free BEep app, step by step, with a video. No account and no terminal needed.
+category: "mod"
+---
+
+:::note[Written by an AI]
+This page was written by an LLM (Claude) from Zane's video below, and checked by Zane before it was published.
+:::
+
+This is the easiest way to bring Jibo back: [BEep](https://apps.5x1.com), [5x1](https://www.5x1.com)'s free app, does the USB work, sets up his Wi-Fi and connects him to the [5x1 server](https://www.5x1.com). There's no account to make and no terminal to type into.
+
+<div style="position:relative;aspect-ratio:16/9;margin:1.5rem 0">
+<iframe src="https://www.youtube-nocookie.com/embed/8SkYGZf1N6c" title="How to Revive your Jibo in 2026 (Easy Version)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px"></iframe>
+</div>
+
+## What You Need
+- Jibo and his power cable. Keep him plugged into power the whole time.
+- A computer running Windows, Mac or Linux.
+- A micro-USB cable that supports data (some cheap ones only charge).
+- Your Wi-Fi name and password.
+- At least an hour. Most of it is waiting.
+
+## 1. Put Jibo in RCM Mode
+RCM (**R**e**C**overy **M**ode) lets your computer talk to Jibo over USB.
+
+1. Power Jibo down completely.
+2. Open the hatch on the back of his head.
+3. Plug the micro-USB cable into the port under the hatch, and the other end into your computer.
+
+   ![The micro-USB cable plugged into the port under Jibo's hatch](../../../assets/beep/plug-usb.jpg)
+
+4. Make sure Jibo is connected to power.
+5. Hold down **button 1** (the RCM button), and while you're still holding it, press **button 2** (the power button). Then let go.
+
+   ![Button 1 is the small RCM button, button 2 is the power button next to it](../../../assets/beep/rcm-buttons.jpg)
+
+6. His face light should turn on and **stay on**, and you won't hear his startup chime. That means he's in RCM mode. If he starts up normally, power him down and try again.
+
+## 2. Get BEep
+1. On your computer, go to [apps.5x1.com](https://apps.5x1.com).
+2. Download and open the latest BEep for your computer: Windows, Mac or Linux.
+
+   ![The 5x1 apps page with BEep at the top](../../../assets/beep/apps-5x1.jpg)
+
+3. **On Windows,** install the USB driver when BEep asks. You only need to do this once.
+
+BEep's **Tools** are at the bottom of its home screen.
+
+![BEep's home screen, with Convert to 5x1 and the USB tools at the bottom](../../../assets/beep/beep-home.jpg)
+
+## 3. Back Up Jibo (Optional, Recommended)
+This step is optional, but we really encourage it: with a full backup you can always put Jibo back the way he was.
+
+1. Click **Back up eMMC**, then **Back up**.
+2. Wait. This takes about **1 to 2 hours**. Keep Jibo plugged in.
+
+![The Back up eMMC window](../../../assets/beep/backup.jpg)
+
+The backup goes in a `Jibo-Backups` folder in your home folder. If BEep can't find Jibo, put him back in [RCM mode](#1-put-jibo-in-rcm-mode).
+
+## 4. Enter int-developer Mode
+1. Click **Enter int-developer**, then **Enter int-developer** again in the window that opens.
+2. Wait a few minutes until it's done. Keep Jibo plugged in.
+
+![The Enter int-developer window](../../../assets/beep/int-developer.jpg)
+
+## 5. Connect Jibo to Wi-Fi
+1. Click **Set Wi-Fi network**.
+2. Type your Wi-Fi name, choose **Protected (WPA/WPA2)** or **Open network**, and type the password twice.
+3. Click **Save network** and wait until it's done.
+
+![The Set Wi-Fi network window](../../../assets/beep/wifi.jpg)
+
+## 6. Turn Jibo On
+1. Press the **reset button** (marked R) and unplug the micro-USB cable.
+
+   ![Press the reset button, then unplug the micro-USB cable](../../../assets/beep/reset-unplug.jpg)
+
+2. Close his hatch if you like.
+3. Turn him on and wait for a **green checkmark** on his screen. This may take a bit.
+4. Under the checkmark he shows his Wi-Fi and his **IP address** (for example `IP 192.168.1.23`). Write it down.
+
+![Jibo's green checkmark, with his Wi-Fi and IP address underneath](../../../assets/beep/checkmark.jpg)
+
+## 7. Convert Him to 5x1
+1. In BEep, click **Convert to 5x1** and type the IP address from his screen.
+2. Click **Convert to 5x1** and wait. Keep BEep open; it shows the progress as it goes and takes several minutes. (If BEep closes, the convert keeps going on Jibo. Open Convert again with the same IP to keep following it.)
+
+![The Convert to 5x1 window](../../../assets/beep/convert.jpg)
+
+You can also do this step from your phone with BEep for [iPhone or Android](https://apps.5x1.com): tap **Convert a Jibo to 5x1** and type his IP.
+
+## 8. Reboot and Let Him Update
+1. When the convert is done, reboot Jibo by pressing the **reset button** under his hatch.
+
+   ![Press the reset button to reboot Jibo](../../../assets/beep/reset.jpg)
+
+2. He'll now update by himself. He shows the Jibo logo, connects to Wi-Fi, then shows **Installing big things** and **Installing super powers** and restarts a few times. Despite how it looks, he doesn't lose any data.
+
+   ![Jibo installing his updates](../../../assets/beep/installing.jpg)
+
+3. Wait until he wakes up and looks around. This part takes a while (it's sped up 100x in the video).
+
+![Jibo awake on 5x1](../../../assets/beep/awake.jpg)
+
+That's it: Jibo is on [5x1](https://www.5x1.com). Say "Hey Jibo"! To see his screen, change his look and manage his skills, open BEacon at `http://[his IP]:8123` in your browser, or tap him in BEep.
+
+## If You Get Stuck
+- If BEep says it can't find Jibo on USB, check the cable (it has to carry data) and put him back in [RCM mode](#1-put-jibo-in-rcm-mode).
+- If the convert says it couldn't log in, check the IP address, and make sure steps 4 and 5 finished.
+- Ask in the [Jibo Revival Group Discord](https://discord.gg/CBVJzkRGwN) or on the [forum](https://forum.jiborevival.com). Say which step you're on, what Jibo shows, and paste any error from BEep.
+- Prefer doing things yourself? The [DFU Mod Toolkit](/mod/dfu-toolkit/) and the [Connect to 5x1](/mod/pmscript/) page cover the same steps by hand.
+
+:::note[Written by an AI]
+This page was written by an LLM (Claude), not a human. Zane checked it against his video before it was published.
+:::

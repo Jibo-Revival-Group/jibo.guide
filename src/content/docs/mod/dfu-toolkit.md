@@ -4,6 +4,11 @@ description: Back up your Jibo and get him ready over USB
 category: "mod"
 ---
 
+:::tip[Going with 5x1?]
+[BEep](/mod/beep/) does these USB steps for 5x1 from one app, so you don't need the toolkit. This page is for Phoenix, or for doing things by hand.
+:::
+
+
 The Jibo DFU Mod Toolkit talks to Jibo over USB. It backs him up, changes his mode and Wi-Fi, and installs software images, from a window that walks you through each step. It replaces [JiboAutoMod](/mod/automod/): there's a single download for Windows, Mac and Linux, and nothing to compile.
 
 :::tip[Info]{icon="information"}

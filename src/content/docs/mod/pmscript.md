@@ -4,21 +4,25 @@ description: Installing BEam and pointing your robot at a server.
 category: "mod"
 ---
 
+:::tip[Easiest way]
+[Revive Jibo with BEep](/mod/beep/) does all of this, and the USB steps before it, from one app. This page is for doing it by hand.
+:::
+
 Now that you have SSH access to your robot, it's time to set up the robot side! This will:
 - Install BEam (Community Software)
-- Point Jibo at 5x1 (Revival Server)
+- Point Jibo at [5x1](https://www.5x1.com) (Revival Server)
 - Install Let's Encrypt certificates (for secure connections)
 - Setup OTA Updates on JOAP (so you can get latest software)
 
 ## Before You Start
-Jibo needs to be in int-developer mode and on your Wi-Fi, and you need his IP address. The [DFU Mod Toolkit](/mod/dfu-toolkit/) does all of that: follow it through [Restart Jibo and Find His IP](/mod/dfu-toolkit/#restart-jibo-and-find-his-ip). His IP is on his boot screen. If you modded him with [JiboAutoMod (Legacy)](/mod/automod/), use the IP you wrote down then.
+Jibo needs to be in int-developer mode and on your Wi-Fi, and you need his IP address. [BEep](/mod/beep/) does all of that (steps 1 to 6). So does the [DFU Mod Toolkit](/mod/dfu-toolkit/): follow it through [Restart Jibo and Find His IP](/mod/dfu-toolkit/#restart-jibo-and-find-his-ip). His IP is on his boot screen. If you modded him with [JiboAutoMod (Legacy)](/mod/automod/), use the IP you wrote down then.
 
 :::caution[Coming from Phoenix?]
 If Jibo is running [Phoenix](/mod/phoenix/), his firewall must be open before you can switch him to 5x1. BEep and the steps below both log in to Jibo over SSH, and his firewall blocks that. Putting him in int-developer mode with [Set int-developer Mode and Wi-Fi](/mod/dfu-toolkit/#set-int-developer-mode-and-wi-fi) opens it.
 :::
 
 ## Use BEep (Easiest)
-BEep is 5x1's phone app. It can run the Post-Mod script on Jibo for you, so you don't need a computer or a terminal. Your phone has to be on the same Wi-Fi as Jibo.
+BEep is [5x1](https://www.5x1.com)'s app for phones and computers. It can run the Post-Mod script on Jibo for you, so you don't need a terminal. Your phone has to be on the same Wi-Fi as Jibo.
 
 1. Install BEep from [apps.5x1.com](https://apps.5x1.com):
    - **iPhone or iPad:** add BEep with AltStore or SideStore using the source on that page.

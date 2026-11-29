@@ -18,6 +18,7 @@ export default defineConfig({
 				{
 					label: 'Mod a Jibo',
 					items: [
+						{ label: 'Revive with BEep (Easiest)', slug: 'mod/beep' },
 						{ label: 'Using the DFU Toolkit', slug: 'mod/dfu-toolkit' },
 						{ label: 'Connect to 5x1', slug: 'mod/pmscript' },
 						{ label: 'Connect to Phoenix', slug: 'mod/phoenix' },

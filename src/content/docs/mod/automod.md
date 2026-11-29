@@ -5,7 +5,7 @@ category: "mod"
 ---
 
 :::caution[Legacy]
-JiboAutoMod was the original mod tool, and the [Jibo DFU Mod Toolkit](/mod/dfu-toolkit/) has replaced it. The toolkit is a single download for Windows, Mac and Linux, needs nothing compiled, and saves a backup before every change. These steps are kept here for anyone who already uses JiboAutoMod. A Jibo modded with it works with the rest of this guide.
+JiboAutoMod was the original mod tool, and [BEep](/mod/beep/) (for [5x1](https://www.5x1.com)) and the [Jibo DFU Mod Toolkit](/mod/dfu-toolkit/) have replaced it. The toolkit is a single download for Windows, Mac and Linux, needs nothing compiled, and saves a backup before every change. These steps are kept here for anyone who already uses JiboAutoMod. A Jibo modded with it works with the rest of this guide.
 :::
 
 :::tip[Info]{icon="information"}

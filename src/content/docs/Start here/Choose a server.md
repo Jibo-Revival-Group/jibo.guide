@@ -6,11 +6,11 @@ sidebar:
   order: 2
 ---
 
-Jibo needs a server to understand "Hey Jibo", get updates and do most of what he used to. The original one shut down in 2019. This guide covers two community servers you can connect him to: **5x1** and **Phoenix**. Both are free and open source, and you start both the same way, with the [DFU Mod Toolkit](/mod/dfu-toolkit/). They go about it differently though, so it's worth reading about both before you pick.
+Jibo needs a server to understand "Hey Jibo", get updates and do most of what he used to. The original one shut down in 2019. This guide covers two community servers you can connect him to: **[5x1](https://www.5x1.com)** and **Phoenix**. Both are free and open source. They're set up with different tools ([BEep](/mod/beep/) for 5x1, the [DFU Mod Toolkit](/mod/dfu-toolkit/) for Phoenix) and go about things differently, so it's worth reading about both before you pick.
 
 ## 5x1 (the BEcosystem)
 
-5x1 is home to the BEcosystem, a vibrant collection of community-driven projects built to bring Jibo back to life. Experience Jibo just like he used to be, enhanced with powerful new features deployed almost weekly.
+[5x1](https://www.5x1.com) is home to the BEcosystem, a vibrant collection of community-driven projects built to bring Jibo back to life. Experience Jibo just like he used to be, enhanced with powerful new features deployed almost weekly.
 
 Under the hood, 5x1's custom primary server (BEefy) has been completely rewritten in C# to be faster, lighter, and far more efficient than Jibo's original Node.js cloud service. Your robot retains his iconic personality and core feature set, but with expanded responses and a fully modernized, privacy-focused networking stack.
 
@@ -37,7 +37,7 @@ Under the hood, 5x1's custom primary server (BEefy) has been completely rewritte
 
 A good fit if you want Jibo to work like he used to, while getting extra features for free.
 
-**Setup:** 5x1 is completely free. To set it up, put Jibo into developer mode on your Wi-Fi using the [DFU Mod Toolkit](/mod/dfu-toolkit/), then run the 5x1 post-mod script over SSH (or use the BEep mobile app). Visit [5x1.com](https://5x1.com) for full step-by-step guides.
+**Setup:** 5x1 is completely free, with no account. [BEep](/mod/beep/) for Windows, Mac or Linux backs Jibo up, puts him on your Wi-Fi and connects him to 5x1, all from one app; see [Revive Jibo with BEep](/mod/beep/) for the steps and a video. Visit [5x1.com](https://www.5x1.com) to learn more.
 
 ## Phoenix
 
@@ -54,16 +54,16 @@ A good fit if you want Jibo to work the way he originally did, with the app's ho
 | On Jibo | BEam: community skills built on his originals | His original skills, kept up to date by Phoenix |
 | "Hey Jibo" goes to | BEefy, at api.5x1.com | Phoenix, at jibo.io |
 | Updates | BEaker, for BEam and Jibo's services | Phoenix, for Jibo's OS, services and skills |
-| Setup | DFU toolkit, int-developer mode, then the post-mod script over SSH or BEep (Free Mobile App) | DFU toolkit, the Phoenix image, then a QR code from the console |
+| Setup | [BEep](/mod/beep/): back up, int-developer mode, Wi-Fi and Convert to 5x1, all in one app | DFU toolkit, the Phoenix image, then a QR code from the console |
 | Account | None | Free jibo.io account |
 | Run your own server | Yes, from BEefy's source | Yes, from Phoenix's source |
-| Mobile App | BEep, available on Altstore and F-droid | None |
+| App | BEep for Windows, Mac and Linux, plus iPhone (AltStore) and Android (F-Droid) | None |
 | Storage | On Robot | Data Stored by Phoenix |
 | Cost | Free | Free |
 | Source | [Jibo-Revival-Group on GitHub](https://github.com/Jibo-Revival-Group) | [Paskooter/phoenix on GitHub](https://github.com/Paskooter/phoenix) |
 
-Each project explains what data it keeps: see [5x1.com](https://5x1.com) and [jibo.io/privacy](https://jibo.io/privacy).
+Each project explains what data it keeps: see [5x1.com](https://www.5x1.com/what-5x1-stores.html) and [jibo.io/privacy](https://jibo.io/privacy).
 
 ## Can I switch later?
 
-Yes. The DFU toolkit can put Jibo back in int-developer mode or reflash him whenever you like. And if you make a full backup before you start, you can always restore him to how he was.
+Yes. BEep and the DFU toolkit can both put Jibo back in int-developer mode whenever you like, and the toolkit can reflash him. And if you make a full backup before you start, you can always restore him to how he was.
