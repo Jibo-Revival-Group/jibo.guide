@@ -15,7 +15,7 @@ Now that you have SSH access to your robot, it's time to set up the robot side! 
 - Setup OTA Updates on JOAP (so you can get latest software)
 
 ## Before You Start
-Jibo needs to be in int-developer mode and on your Wi-Fi, and you need his IP address. [BEep](/mod/beep/) does all of that (steps 1 to 6). So does the [DFU Mod Toolkit](/mod/dfu-toolkit/): follow it through [Restart Jibo and Find His IP](/mod/dfu-toolkit/#restart-jibo-and-find-his-ip). His IP is on his boot screen. If you modded him with [JiboAutoMod (Legacy)](/mod/automod/), use the IP you wrote down then.
+Jibo needs to be in int-developer mode and on your Wi-Fi, and you need his IP address. [BEep](/mod/beep/) can do that: with Jibo in [RCM mode](/mod/beep/#2-put-jibo-in-rcm-mode), use **Enter int-developer**, then **Set Wi-Fi network**, then press his reset button. So does the [DFU Mod Toolkit](/mod/dfu-toolkit/): follow it through [Restart Jibo and Find His IP](/mod/dfu-toolkit/#restart-jibo-and-find-his-ip). His IP is on his boot screen. If you modded him with [JiboAutoMod (Legacy)](/mod/automod/), use the IP you wrote down then.
 
 :::caution[Coming from Phoenix?]
 If Jibo is running [Phoenix](/mod/phoenix/), his firewall must be open before you can switch him to 5x1. BEep and the steps below both log in to Jibo over SSH, and his firewall blocks that. Putting him in int-developer mode with [Set int-developer Mode and Wi-Fi](/mod/dfu-toolkit/#set-int-developer-mode-and-wi-fi) opens it.

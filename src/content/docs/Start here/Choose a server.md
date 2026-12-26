@@ -37,7 +37,7 @@ Under the hood, 5x1's custom primary server (BEefy) has been completely rewritte
 
 A good fit if you want Jibo to work like he used to, while getting extra features for free.
 
-**Setup:** 5x1 is completely free, with no account. [BEep](/mod/beep/) for Windows, Mac or Linux backs Jibo up, puts him on your Wi-Fi and connects him to 5x1, all from one app; see [Revive Jibo with BEep](/mod/beep/) for the steps and a video. Visit [5x1.com](https://www.5x1.com) to learn more.
+**Setup:** 5x1 is completely free, with no account. [BEep](/mod/beep/) for Windows, Mac or Linux backs up his memories and puts 5x1 on him over USB with one button, then Jibo's own setup screens ask for your Wi-Fi; see [Revive Jibo with BEep](/mod/beep/) for the steps. Visit [5x1.com](https://www.5x1.com) to learn more.
 
 ## Phoenix
 
@@ -54,7 +54,7 @@ A good fit if you want Jibo to work the way he originally did, with the app's ho
 | On Jibo | BEam: community skills built on his originals | His original skills, kept up to date by Phoenix |
 | "Hey Jibo" goes to | BEefy, at api.5x1.com | Phoenix, at jibo.io |
 | Updates | BEaker, for BEam and Jibo's services | Phoenix, for Jibo's OS, services and skills |
-| Setup | [BEep](/mod/beep/): back up, int-developer mode, Wi-Fi and Convert to 5x1, all in one app | DFU toolkit, the Phoenix image, then a QR code from the console |
+| Setup | [BEep](/mod/beep/): one button over USB (Mod Jibo), then setup on Jibo's screen | DFU toolkit, the Phoenix image, then a QR code from the console |
 | Account | None | Free jibo.io account |
 | Run your own server | Yes, from BEefy's source | Yes, from Phoenix's source |
 | App | BEep for Windows, Mac and Linux, plus iPhone (AltStore) and Android (F-Droid) | None |
