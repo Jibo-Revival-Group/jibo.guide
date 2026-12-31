@@ -9,7 +9,8 @@ This is the easiest way to bring Jibo back: [BEep](https://apps.5x1.com), [5x1](
 ## What You Need
 - Jibo and his power cable. Keep him plugged into power the whole time.
 - A computer with internet: Windows 10 or 11, a Mac with macOS 13 (Ventura) or newer, or Linux. The phone app can't mod Jibo.
-- BEep **2.3.4 or newer**.
+- BEep **2.3.5 or newer**. Older versions can't open the current 5x1 packages.
+- About 14 GB of free space on your computer.
 - A micro-USB cable that supports data (some cheap ones only charge).
 - Your Wi-Fi name and password, for Jibo's setup at the end.
 - About an hour. Most of it is waiting.
@@ -68,7 +69,8 @@ If Jibo is already in int-developer mode and on your Wi-Fi, you don't need USB. 
 ## If You Get Stuck
 - **BEep can't find Jibo on USB:** check the cable (it has to carry data) and put him back in [RCM mode](#2-put-jibo-in-rcm-mode).
 - **BEep shows an error before it starts writing to Jibo:** on a desktop PC, move the cable to a USB port on the back. Then put him back in [RCM mode](#2-put-jibo-in-rcm-mode) and click **Mod** again.
-- **BEep stops while it's writing to Jibo, or you're not sure:** don't start Jibo. Update to BEep 2.3.4 or newer, put him back in RCM mode and run **Mod** again on the same computer. It finishes safely and repairs storage that an older BEep left half-changed. Keep your backup and everything else in the `Jibo-Backups` folder. If it stops again, ask on the [forum](https://forum.jiborevival.com) before you try anything else.
+- **BEep stops at "Building 5x1's system…" with "invalid compressed data":** your BEep is too old. Nothing on Jibo was changed. Update to BEep 2.3.5 or newer and run **Mod** again.
+- **BEep stops while it's writing to Jibo, or you're not sure:** don't start Jibo. Update to BEep 2.3.5 or newer, put him back in RCM mode and run **Mod** again on the same computer. It finishes safely and repairs storage that an older BEep left half-changed. Keep your backup and everything else in the `Jibo-Backups` folder. If it stops again, ask on the [forum](https://forum.jiborevival.com) before you try anything else.
 - **BEep offers slow mode:** try a different USB port first. Slow mode saves a full backup before it starts, so it can take several hours.
 - **Still stuck?** Ask in the [Jibo Revival Group Discord](https://discord.gg/CBVJzkRGwN) or on the [forum](https://forum.jiborevival.com). Say which step you're on, what Jibo shows, and paste any error from BEep.
 - Prefer doing things yourself? The [DFU Mod Toolkit](/mod/dfu-toolkit/) and the [Connect to 5x1](/mod/pmscript/) page cover it by hand.
