@@ -22,21 +22,19 @@ If Jibo is running [Phoenix](/mod/phoenix/), his firewall must be open before yo
 :::
 
 ## Use BEep (Easiest)
-BEep is [5x1](https://www.5x1.com)'s app for phones and computers. It can run the Post-Mod script on Jibo for you, so you don't need a terminal. Your phone has to be on the same Wi-Fi as Jibo.
+BEep for computers is [5x1](https://www.5x1.com)'s app for Windows, Mac and Linux. It can run the Post-Mod script on Jibo for you, so you don't need a terminal. Your computer has to be on the same Wi-Fi as Jibo. (The phone app can't do this step.)
 
-1. Install BEep from [apps.5x1.com](https://apps.5x1.com):
-   - **iPhone or iPad:** add BEep with AltStore or SideStore using the source on that page.
-   - **Android:** download the APK, or tap "Add to F-Droid" to get updates through F-Droid.
-2. Open BEep and tap **Convert a Jibo to 5x1**.
-3. Type in Jibo's IP address and tap **Convert to 5x1**.
-4. Keep BEep open while it works. It shows the script's progress as it goes, and this takes several minutes. (If BEep closes or your phone locks, the script keeps going on Jibo. Open Convert again with the same IP to keep following it.)
-5. When BEep says Jibo is restarting into 5x1, you're done. After a couple of minutes he'll show up under **Your robots** in BEep.
+1. Install BEep on your computer from [apps.5x1.com](https://apps.5x1.com).
+2. Open BEep and click **Convert to 5x1**.
+3. Type in Jibo's IP address and click **Convert to 5x1**.
+4. Keep BEep open while it works. It shows the script's progress as it goes, and this takes several minutes. (If BEep closes, the script keeps going on Jibo. Open Convert again with the same IP to keep following it.)
+5. When BEep says Jibo is restarting into 5x1, you're done. Give him a couple of minutes to start.
 
 If BEep says it couldn't log in, check the IP address and make sure Jibo was modded and is in int-developer mode. If it says the script stopped with an error, its output is shown in BEep; share that in the [Jibo Revival Group Discord](https://discord.gg/CBVJzkRGwN).
 
 Once it finishes, skip to [Update Services](#update-services).
 
-## Use a Computer
+## Use a Terminal
 If you'd rather do it yourself, you can run the same script over SSH.
 
 You'll run these commands from a terminal on your computer: Terminal on a Mac or Linux, or PowerShell on Windows.
