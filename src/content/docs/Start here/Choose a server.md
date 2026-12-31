@@ -55,7 +55,7 @@ A good fit if you want Jibo to work the way he originally did, with the app's ho
 | --- | --- | --- |
 | On Jibo | BEam: community skills built on his originals | His original skills, kept up to date by Phoenix |
 | "Hey Jibo" goes to | 5x1's BEefy, at api.5x1.com, or stays on Jibo in Local mode | Phoenix, at jibo.io |
-| Updates | BEaker, for Jibo's OS, services and skills, signed by 5x1 | Phoenix, for Jibo's OS, services and skills |
+| Updates | BEaker, for Jibo's OS, services and skills, signed by 5x1 | Phoenix, for Jibo's OS, services and skills, signed by Phoenix |
 | Setup | [BEep](/mod/beep/): one button over USB (Mod Jibo), then setup on Jibo's screen | DFU toolkit, the Phoenix image, then a QR code from the console |
 | Account | None | Free jibo.io account |
 | Run your own server | Yes, but it's complicated, from BEefy's source | Yes, from Phoenix's source |
